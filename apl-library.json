@@ -1,0 +1,20 @@
+{
+  "name": "django_unfold_admin_list_filter_dropdown",
+  "package": "django-unfold-admin-list-filter-dropdown",
+  "version": "1.0.0",
+  "title": "مكتبة django_unfold_admin_list_filter_dropdown — مكتبة django_unfold_admin_listfilter_dropdown للغة APL للغة APL",
+  "description": "مكتبة django_unfold_admin_listfilter_dropdown للغة APL. كلمات عربية للغة APL تلف حزمة django_unfold_admin_listfilter_dropdown.",
+  "entry": "django_unfold_admin_list_filter_dropdown_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-unfold-admin-list-filter-dropdown"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_unfold_admin_list_filter_dropdown"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_unfold_admin_list_filter_dropdown"
+}
